@@ -2,13 +2,8 @@ msgid ""
 msgstr "Content-Type: text/plain; charset=UTF-8\n"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:251
-msgid ""
-"\"1-3\" is for segmentation at TCP layer, applying to the beginning 1 to 3 "
-"data writes by the client. \"tlshello\" is for TLS client hello packet "
-"fragmentation."
-msgstr ""
-"\"1-3\" 是 TCP 的流切片，应用于客户端第 1 至第 3 次写数据。\"tlshello\" 是 "
-"TLS 握手包切片。"
+msgid "\"1-3\" is for segmentation at TCP layer, applying to the beginning 1 to 3 data writes by the client. \"tlshello\" is for TLS client hello packet fragmentation."
+msgstr "\"1-3\" 是 TCP 的流切片，应用于客户端第 1 至第 3 次写数据。\"tlshello\" 是 TLS 握手包切片。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/server.lua:103
 msgid "0"
@@ -77,12 +72,8 @@ msgid "<font><b>"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:75
-msgid ""
-"<h3>Support SS/SSR/V2RAY/XRAY/TROJAN/TUIC/HYSTERIA2/ANYTLS/NAIVEPROXY/SOCKS5/CLASH "
-"etc.</h3>"
-msgstr ""
-"<h3>支持 SS/SSR/V2RAY/XRAY/TROJAN/TUIC/HYSTERIA2/ANYTLS/NAIVEPROXY/SOCKS5/CLASH 等协"
-"议。</h3>"
+msgid "<h3>Support SS/SSR/V2RAY/XRAY/TROJAN/TUIC/HYSTERIA2/ANYTLS/NAIVEPROXY/SOCKS5/CLASH etc.</h3>"
+msgstr "<h3>支持 SS/SSR/V2RAY/XRAY/TROJAN/TUIC/HYSTERIA2/ANYTLS/NAIVEPROXY/SOCKS5/CLASH 等协议。</h3>"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:269
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:284
@@ -350,8 +341,7 @@ msgid "Certificate fingerprint"
 msgstr "证书指纹"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_header.htm:39
-msgid ""
-"Certificate fingerprint retrieved successfully, but no input field found!"
+msgid "Certificate fingerprint retrieved successfully, but no input field found!"
 msgstr "已成功获取证书指纹，但未找到对应的输入框！"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_header.htm:76
@@ -384,9 +374,7 @@ msgid "Check Update"
 msgstr "检查更新"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/component.lua:6
-msgid ""
-"Check installed component versions and upgrade them online from the upstream "
-"release page."
+msgid "Check installed component versions and upgrade them online from the upstream release page."
 msgstr "检测已安装组件版本，并从上游发布页在线升级。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:109
@@ -540,8 +528,7 @@ msgid "Connection Timeout"
 msgstr "连接超时"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1529
-msgid ""
-"Controls the policy used when performing DNS queries for ECH configuration."
+msgid "Controls the policy used when performing DNS queries for ECH configuration."
 msgstr "控制使用 DNS 查询 ECH 配置时的策略。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:648
@@ -549,8 +536,7 @@ msgid "Convert Address"
 msgstr "转换订阅模板API服务器"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:643
-msgid ""
-"Convert subscriptions to Clash/Mihomo YAML with a subscription template URL."
+msgid "Convert subscriptions to Clash/Mihomo YAML with a subscription template URL."
 msgstr "使用订阅转换模板 URL 将订阅转换为 Clash/Mihomo YAML。"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/ssrurl.htm:93
@@ -596,8 +582,7 @@ msgid "Custom Client Proxies Rules"
 msgstr "自定义客户端代理规则"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:191
-msgid ""
-"Custom DNS Server (supports format IP:PORT, domain name, or scheme://...)."
+msgid "Custom DNS Server (supports format IP:PORT, domain name, or scheme://...)."
 msgstr "支持格式： IP:端口、域名或 scheme://... 等。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:171
@@ -610,11 +595,8 @@ msgid "Custom DNS Server format as IP:PORT (default: disabled)"
 msgstr "格式为 IP:PORT（默认：禁用）"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:228
-msgid ""
-"Custom DNS Server format as tcp://IP:PORT or tls://DOMAIN:PORT "
-"(tcp://8.8.8.8 or tls://dns.google:853)"
-msgstr ""
-"格式为tcp://IP:Port或tls://域名:Port (tcp://8.8.8.8或tls://dns.google:853)"
+msgid "Custom DNS Server format as tcp://IP:PORT or tls://DOMAIN:PORT (tcp://8.8.8.8 or tls://dns.google:853)"
+msgstr "格式为tcp://IP:Port或tls://域名:Port (tcp://8.8.8.8或tls://dns.google:853)"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:625
 msgid "Custom Plugin Path"
@@ -637,9 +619,7 @@ msgid "Custom client proxy rules saved."
 msgstr "自定义客户端代理规则已保存。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1407
-msgid ""
-"Custom finalmask overrides mkcp, hysteria2, fragment, noise, and related "
-"settings."
+msgid "Custom finalmask overrides mkcp, hysteria2, fragment, noise, and related settings."
 msgstr "自定义 finalmask 将覆盖 mkcp、hysteria2、fragment、noise 等相关配置。"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/backup_restore.htm:4
@@ -695,19 +675,12 @@ msgid "Default value 0 indicatesno heartbeat."
 msgstr "默认为 0 表示无心跳。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1655
-msgid ""
-"Default: disable. When entering a negative number, such as -1, The Mux "
-"module will not be used to carry TCP traffic."
+msgid "Default: disable. When entering a negative number, such as -1, The Mux module will not be used to carry TCP traffic."
 msgstr "默认：禁用。填负数时，如 -1，不使用 Mux 模块承载 TCP 流量。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1668
-msgid ""
-"Default:16. When entering a negative number, such as -1, The Mux module will "
-"not be used to carry UDP traffic, Use original UDP transmission method of "
-"proxy protocol."
-msgstr ""
-"默认值：16。填负数时，如 -1，不使用 Mux 模块承载 UDP 流量。将使用代理协议原本"
-"的 UDP 传输方式。"
+msgid "Default:16. When entering a negative number, such as -1, The Mux module will not be used to carry UDP traffic, Use original UDP transmission method of proxy protocol."
+msgstr "默认值：16。填负数时，如 -1，不使用 Mux 模块承载 UDP 流量。将使用代理协议原本的 UDP 传输方式。"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/clash_main_panel.htm:373
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/clash_panel_button.htm:41
@@ -720,12 +693,8 @@ msgid "Defaults Restored!"
 msgstr "默认值已恢复！"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/clash_main_panel.htm:1110
-msgid ""
-"Define per-client Mihomo proxy targets. Rules are injected as SRC-IP-CIDR "
-"entries before the original Clash rules."
-msgstr ""
-"为每个客户端指定 Mihomo 代理目标。规则会以 SRC-IP-CIDR 形式注入到原始 Clash "
-"规则之前。"
+msgid "Define per-client Mihomo proxy targets. Rules are injected as SRC-IP-CIDR entries before the original Clash rules."
+msgstr "为每个客户端指定 Mihomo 代理目标。规则会以 SRC-IP-CIDR 形式注入到原始 Clash 规则之前。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:347
 msgid "Delay (ms)"
@@ -896,9 +865,7 @@ msgid "Enable Mihomo core"
 msgstr "启用 Mihomo 核心"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1699
-msgid ""
-"Enable Multipath TCP, need to be enabled in both server and client "
-"configuration."
+msgid "Enable Multipath TCP, need to be enabled in both server and client configuration."
 msgstr "启用 Multipath TCP，需在服务端和客户端配置中同时启用。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1635
@@ -1104,9 +1071,7 @@ msgid "Flow"
 msgstr "流控（Flow）"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:139
-msgid ""
-"For Apple domains equipped with Chinese mainland CDN, always responsive to "
-"Chinese CDN IP addresses"
+msgid "For Apple domains equipped with Chinese mainland CDN, always responsive to Chinese CDN IP addresses"
 msgstr "配备中国大陆 CDN 的 Apple 域名，始终应答中国大陆 CDN 地址"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:307
@@ -1114,9 +1079,7 @@ msgid "For specific usage, see:"
 msgstr "具体使用方法，具体请参见："
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:689
-msgid ""
-"Format as 10000:20000 or 10000-20000 Multiple groups are separated by commas "
-"(,)."
+msgid "Format as 10000:20000 or 10000-20000 Multiple groups are separated by commas (,)."
 msgstr "格式为：10000:20000 或 10000-20000 多组时用逗号（,）隔开。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:248
@@ -1341,14 +1304,11 @@ msgid "IP Stack Preference"
 msgstr "IP 栈优先级"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:203
-msgid ""
-"IP:PORT, Domain, or Protocol URL (e.g. 8.8.8.8:53, dns.google, https://...)."
-msgstr ""
-"IP：端口，域名，或者协议 URL (例如：8.8.8.8:53，dns.google，https://...)。"
+msgid "IP:PORT, Domain, or Protocol URL (e.g. 8.8.8.8:53, dns.google, https://...)."
+msgstr "IP：端口，域名，或者协议 URL (例如：8.8.8.8:53，dns.google，https://...)。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:627
-msgid ""
-"If disabled, Redir-Host mode will be used which returns real IP addresses."
+msgid "If disabled, Redir-Host mode will be used which returns real IP addresses."
 msgstr "若禁用，将使用返回真实 IP 地址的 Redir-Host 模式。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:148
@@ -1356,9 +1316,7 @@ msgid "If empty, Not change Apple domains parsing DNS (Default is empty)"
 msgstr "如果为空，则不更改 Apple 域名解析 DNS（默认为空）"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1516
-msgid ""
-"If it is not empty, it indicates that the Client has enabled Encrypted "
-"Client, see:"
+msgid "If it is not empty, it indicates that the Client has enabled Encrypted Client, see:"
 msgstr "如果不为空，表示客户端已启用加密客户端，具体请参见："
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:972
@@ -1366,11 +1324,8 @@ msgid "If this option is not set, the socket behavior is platform dependent."
 msgstr "如果未设置此选项，则 Socket 行为依赖于平台。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1603
-msgid ""
-"If true, allowss insecure connection at TLS client, e.g., TLS server uses "
-"unverifiable certificates."
-msgstr ""
-"是否允许不安全连接。当选择时，将不会检查远端主机所提供的 TLS 证书的有效性。"
+msgid "If true, allowss insecure connection at TLS client, e.g., TLS server uses unverifiable certificates."
+msgstr "是否允许不安全连接。当选择时，将不会检查远端主机所提供的 TLS 证书的有效性。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1752
 msgid "If you have a self-signed certificate,please check the box"
@@ -1527,15 +1482,8 @@ msgid "Latest Version"
 msgstr "最新版本"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1538
-msgid ""
-"Leave enabled. When off, mihomo strips X25519MLKEM768 out of an otherwise "
-"current Chrome fingerprint, which is itself a strong distinguishing feature; "
-"Xray servers refuse such clients by default for that reason. Turn it off "
-"only for a REALITY server too old to understand it, see:"
-msgstr ""
-"保持启用。关闭后，mihomo 会从原本是最新版 Chrome 的指纹中剔除 "
-"X25519MLKEM768，这本身就是一种强特征；Xray 服务端默认会因此拒绝这类客户端。"
-"仅当 REALITY 服务端过旧、无法识别它时才关闭，参见："
+msgid "Leave enabled. When off, mihomo strips X25519MLKEM768 out of an otherwise current Chrome fingerprint, which is itself a strong distinguishing feature; Xray servers refuse such clients by default for that reason. Turn it off only for a REALITY server too old to understand it, see:"
+msgstr "保持启用。关闭后，mihomo 会从原本是最新版 Chrome 的指纹中剔除 X25519MLKEM768，这本身就是一种强特征；Xray 服务端默认会因此拒绝这类客户端。仅当 REALITY 服务端过旧、无法识别它时才关闭，参见："
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:163
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:180
@@ -1590,8 +1538,7 @@ msgid "Limit the maximum number of splits."
 msgstr "限制分片的最大数量。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1333
-msgid ""
-"Linux kernel TUN virtual NIC requires system support and root privileges."
+msgid "Linux kernel TUN virtual NIC requires system support and root privileges."
 msgstr "Linux 内核 TUN 虚拟网卡需要系统支持和 root 权限。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/control.lua:21
@@ -1650,12 +1597,8 @@ msgid "Main Server"
 msgstr "主服务器"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:674
-msgid ""
-"Manage multiple subscribe URLs, including Clash subscriptions. Only enabled "
-"entries are included when updating all subscriptions."
-msgstr ""
-"管理多条订阅 URL，包括 Clash 订阅。只有启用的订阅项才会参与“更新所有订阅节"
-"点”。"
+msgid "Manage multiple subscribe URLs, including Clash subscriptions. Only enabled entries are included when updating all subscriptions."
+msgstr "管理多条订阅 URL，包括 Clash 订阅。只有启用的订阅项才会参与“更新所有订阅节点”。"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:47
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:90
@@ -1694,16 +1637,11 @@ msgid "Min"
 msgstr "分"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1669
-msgid ""
-"Min value is 1, Max value is 1024. When omitted or set to 0, Will same path "
-"as TCP traffic."
-msgstr ""
-"最小值 1，最大值 1024。 省略或者填 0 时，将与 TCP 流量走同一条路，也就是传统"
-"的行为。"
+msgid "Min value is 1, Max value is 1024. When omitted or set to 0, Will same path as TCP traffic."
+msgstr "最小值 1，最大值 1024。 省略或者填 0 时，将与 TCP 流量走同一条路，也就是传统的行为。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1656
-msgid ""
-"Min value is 1, Max value is 128. When omitted or set to 0, it equals 8."
+msgid "Min value is 1, Max value is 128. When omitted or set to 0, it equals 8."
 msgstr "最小值 1，最大值 128。省略或者填 0 时都等于 8。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/component.lua:13
@@ -1842,12 +1780,8 @@ msgid "No switchable proxy groups found."
 msgstr "未找到可切换的代理组。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:698
-msgid ""
-"Node order can be dragged with the mouse and takes effect immediately. The "
-"automatic switch order of server nodes is consistent with the node order in "
-"the table."
-msgstr ""
-"节点顺序可用鼠标拖拉后立即生效，服务器节点自动切换顺序和表中节点顺序一致。"
+msgid "Node order can be dragged with the mouse and takes effect immediately. The automatic switch order of server nodes is consistent with the node order in the table."
+msgstr "节点顺序可用鼠标拖拉后立即生效，服务器节点自动切换顺序和表中节点顺序一致。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:300
 msgid "Noise"
@@ -1890,21 +1824,15 @@ msgid "Note: Pure IP without port is not allowed."
 msgstr "注意：不允许使用没有端口的纯 IP。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/log.lua:27
-msgid ""
-"Note: Restoring configurations across different versions may cause "
-"compatibility issues."
+msgid "Note: Restoring configurations across different versions may cause compatibility issues."
 msgstr "注意：不同版本间的配置恢复可能会导致兼容性问题。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:286
-msgid ""
-"Note: When version is higher than 26.6.1, input multiple fragment intervals "
-"saperate with ','."
+msgid "Note: When version is higher than 26.6.1, input multiple fragment intervals saperate with ','."
 msgstr "注意：当版本高于 26.6.1 时，可以输入多个分片间隔，并用英文 ',' 分隔。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:271
-msgid ""
-"Note: When version is higher than 26.6.1, input multiple fragment lengths "
-"saperate with ','."
+msgid "Note: When version is higher than 26.6.1, input multiple fragment lengths saperate with ','."
 msgstr "注意：当版本高于 26.6.1 时，可以输入多个分片长度，并用英文 ',' 分隔。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1710
@@ -2366,8 +2294,7 @@ msgstr "保存订阅设置"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:532
 msgid "Save Words splited by /"
-msgstr ""
-"命中关键字的节点将被保留。多个关键字用 / 分隔。此项为空则不启用保留匹配"
+msgstr "命中关键字的节点将被保留。多个关键字用 / 分隔。此项为空则不启用保留匹配"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:559
 msgid "Save current subscribe settings"
@@ -2649,12 +2576,8 @@ msgid "Supports a fixed value or a random range (e.g., 30, 5-30), minimum 5."
 msgstr "支持固定值或随机范围（如 30 或 5-30），最小 5 秒。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1347
-msgid ""
-"Supports decimal numbers separated by \",\" or Base64-encoded strings, with "
-"a maximum length of 3 bytes."
-msgstr ""
-"支持以“，”分隔的十进制数字，或者经过 Base64 编码的字符串，其最大长度为 3 个字"
-"节。"
+msgid "Supports decimal numbers separated by \",\" or Base64-encoded strings, with a maximum length of 3 bytes."
+msgstr "支持以“，”分隔的十进制数字，或者经过 Base64 编码的字符串，其最大长度为 3 个字节。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:104
 msgid "Switch check cycly(second)"
@@ -2686,9 +2609,7 @@ msgid "TCP Fast Open"
 msgstr "TCP 快速打开"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:248
-msgid ""
-"TCP fragments, which can deceive the censorship system in some cases, such "
-"as bypassing SNI blacklists."
+msgid "TCP fragments, which can deceive the censorship system in some cases, such as bypassing SNI blacklists."
 msgstr "TCP 分片，在某些情况下可以欺骗审查系统，比如绕过 SNI 黑名单。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:262
@@ -2754,12 +2675,8 @@ msgid "TUIC send window"
 msgstr "发送窗口（无需确认即可发送的最大字节数：默认8Mb*2）"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1543
-msgid ""
-"The client has not configured mldsa65Verify, but it will not perform the "
-"\"additional verification\" step and can still connect normally, see:"
-msgstr ""
-"客户端若未配置 mldsa65Verify，但它不会执行 \"附加验证\" 步骤，仍可以正常连"
-"接，具体请参见："
+msgid "The client has not configured mldsa65Verify, but it will not perform the \"additional verification\" step and can still connect normally, see:"
+msgstr "客户端若未配置 mldsa65Verify，但它不会执行 \"附加验证\" 步骤，仍可以正常连接，具体请参见："
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/reset.htm:10
 msgid "The content entered is incorrect!"
@@ -2770,40 +2687,24 @@ msgid "The keep-alive period.(Unit:second)"
 msgstr "心跳包发送间隔（单位：秒）"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:18
-msgid ""
-"The online upgrade downloads and installs the matching NaiveProxy package "
-"for this system from fw876/helloworld releases."
-msgstr ""
-"在线升级会从 fw876/helloworld 发布页下载并安装适配当前系统的 NaiveProxy 软件"
-"包。"
+msgid "The online upgrade downloads and installs the matching NaiveProxy package for this system from fw876/helloworld releases."
+msgstr "在线升级会从 fw876/helloworld 发布页下载并安装适配当前系统的 NaiveProxy 软件包。"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:7
 msgid "Upgrading will overwrite the custom fixes in the current version. Proceed with caution."
 msgstr "升级将覆盖当前版本中的定制修复，请谨慎操作。"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:10
-msgid ""
-"The online upgrade downloads and installs the matching Xray-core package for "
-"this system from fw876/helloworld releases."
-msgstr ""
-"在线升级会从 fw876/helloworld 发布页下载并安装适配当前系统的 Xray-core 软件"
-"包。"
+msgid "The online upgrade downloads and installs the matching Xray-core package for this system from fw876/helloworld releases."
+msgstr "在线升级会从 fw876/helloworld 发布页下载并安装适配当前系统的 Xray-core 软件包。"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:6
-msgid ""
-"The online upgrade downloads the latest luci-app-ssr-plus package from fw876/"
-"helloworld releases and installs the matching IPK or APK package for this "
-"system."
-msgstr ""
-"在线更新会从 fw876/helloworld 发布页下载最新 luci-app-ssr-plus，并根据当前系"
-"统安装匹配的 IPK 或 APK 包。"
+msgid "The online upgrade downloads the latest luci-app-ssr-plus package from fw876/helloworld releases and installs the matching IPK or APK package for this system."
+msgstr "在线更新会从 fw876/helloworld 发布页下载最新 luci-app-ssr-plus，并根据当前系统安装匹配的 IPK 或 APK 包。"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:14
-msgid ""
-"The online upgrade downloads and installs the matching Mihomo IPK or APK "
-"package for this system from fw876/helloworld releases."
-msgstr ""
-"在线升级会从 fw876/helloworld 发布页下载并安装适配当前系统的 Mihomo IPK 或 APK 软件包。"
+msgid "The online upgrade downloads and installs the matching Mihomo IPK or APK package for this system from fw876/helloworld releases."
+msgstr "在线升级会从 fw876/helloworld 发布页下载并安装适配当前系统的 Mihomo IPK 或 APK 软件包。"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/clash_main_panel.htm:816
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/clash_main_panel.htm:871
@@ -2812,8 +2713,7 @@ msgid "This Clash total node is not active. Apply this node first."
 msgstr "该 Clash 总节点当前未启用，请先应用该节点。"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/clash_panel.htm:6
-msgid ""
-"This panel is available only when the current Clash total node is active."
+msgid "This panel is available only when the current Clash total node is active."
 msgstr "该面板仅在当前 Clash 总节点已启用时可用。"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:331
@@ -2883,9 +2783,7 @@ msgid "UDP"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:300
-msgid ""
-"UDP noise, Under some circumstances it can bypass some UDP based protocol "
-"restrictions."
+msgid "UDP noise, Under some circumstances it can bypass some UDP based protocol restrictions."
 msgstr "UDP 噪声，在某些情况下可以绕过一些针对 UDP 协议的限制。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:581
@@ -2974,13 +2872,11 @@ msgid "Update cycle (Day/Week)"
 msgstr "更新周期（天/周）"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:25
-msgid ""
-"Update the Country.mmdb database used by Xray/V2Ray runtime when available."
+msgid "Update the Country.mmdb database used by Xray/V2Ray runtime when available."
 msgstr "更新 Xray/V2Ray 运行时可用的 Country.mmdb 数据库。"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:29
-msgid ""
-"Update the GeoSite.dat database used by Mihomo/Clash runtime when available."
+msgid "Update the GeoSite.dat database used by Mihomo/Clash runtime when available."
 msgstr "更新 Mihomo/Clash 运行时可用的 GeoSite.dat 数据库。"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:34
@@ -3031,12 +2927,8 @@ msgid "Upload Custom YAML File"
 msgstr "上传自定义 YAML 文件"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:612
-msgid ""
-"Upload a custom Clash/Mihomo YAML file. The file will be preprocessed and "
-"saved as a local Clash node."
-msgstr ""
-"上传自定义 Clash/Mihomo YAML 文件。文件会先做预处理，再保存为本地 Clash 节"
-"点。"
+msgid "Upload a custom Clash/Mihomo YAML file. The file will be preprocessed and saved as a local Clash node."
+msgstr "上传自定义 Clash/Mihomo YAML 文件。文件会先做预处理，再保存为本地 Clash 节点。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:308
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:319
@@ -3069,8 +2961,7 @@ msgid "Use MosDNS query"
 msgstr "使用 MosDNS 查询"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1301
-msgid ""
-"Use it together with the DNS disguised type. You can fill in any domain."
+msgid "Use it together with the DNS disguised type. You can fill in any domain."
 msgstr "配合伪装类型 DNS 使用，可随便填一个域名。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/server-config.lua:144
@@ -3188,9 +3079,7 @@ msgid "When selected, it can be accessed from LAN. This may not be safe!"
 msgstr "一旦选定，即可通过局域网进行访问。但这样做可能存在安全隐患！"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/server-config.lua:381
-msgid ""
-"When selected, it can only be accessed locally. Recommended when using "
-"reverse proxies."
+msgid "When selected, it can only be accessed locally. Recommended when using reverse proxies."
 msgstr "一旦启用，它只能在本地进行访问。在使用“反向代理”时建议使用此功能。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:464
@@ -3444,11 +3333,8 @@ msgid "skip"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1683
-msgid ""
-"skip: Not use Mux module to carry UDP 443 traffic, Use original UDP "
-"transmission method of proxy protocol."
-msgstr ""
-"skip：不使用 Mux 模块承载 UDP 443 流量，将使用代理协议原本的 UDP 传输方式。"
+msgid "skip: Not use Mux module to carry UDP 443 traffic, Use original UDP transmission method of proxy protocol."
+msgstr "skip：不使用 Mux 模块承载 UDP 443 流量，将使用代理协议原本的 UDP 传输方式。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1463
 msgid "spiderX"
@@ -3501,25 +3387,16 @@ msgid "Startup Connectivity Check"
 msgstr "启动前连通性检查"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:171
-msgid ""
-"On boot, wait until the internet is reachable before starting the service, "
-"so that node domains can be resolved when the WAN link (e.g. PPPoE) comes up "
-"late. Manual restarts are never delayed. Disable this if SSR Plus is only "
-"used as a LAN-only proxy."
-msgstr ""
-"开机时等待互联网可达后再启动服务，避免 WAN 链路（如 PPPoE）拨号较慢时节点域名"
-"解析失败。手动重启不会被延迟。若 SSR Plus 仅用作纯内网代理，可关闭此项。"
+msgid "On boot, wait until the internet is reachable before starting the service, so that node domains can be resolved when the WAN link (e.g. PPPoE) comes up late. Manual restarts are never delayed. Disable this if SSR Plus is only used as a LAN-only proxy."
+msgstr "开机时等待互联网可达后再启动服务，避免 WAN 链路（如 PPPoE）拨号较慢时节点域名解析失败。手动重启不会被延迟。若 SSR Plus 仅用作纯内网代理，可关闭此项。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:178
 msgid "Check Method"
 msgstr "检查方式"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:178
-msgid ""
-"DNS resolution matches what the service actually needs at startup; ICMP ping "
-"is faster but does not prove that DNS is ready."
-msgstr ""
-"DNS 解析对应服务启动时真正依赖的条件；ICMP ping 更快，但无法证明 DNS 已就绪。"
+msgid "DNS resolution matches what the service actually needs at startup; ICMP ping is faster but does not prove that DNS is ready."
+msgstr "DNS 解析对应服务启动时真正依赖的条件；ICMP ping 更快，但无法证明 DNS 已就绪。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:179
 msgid "DNS resolution"
@@ -3534,9 +3411,7 @@ msgid "Check Servers"
 msgstr "检查服务器"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:184
-msgid ""
-"DNS servers to query, or hosts to ping. The check passes as soon as any one "
-"of them responds."
+msgid "DNS servers to query, or hosts to ping. The check passes as soon as any one of them responds."
 msgstr "用于查询的 DNS 服务器或 Ping 目标地址。任意一个响应即视为通过。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:188
@@ -3558,6 +3433,131 @@ msgstr "重试间隔（秒）"
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:198
 msgid "Maximum wait is Max Retries multiplied by Retry Interval."
 msgstr "最长等待时间为最大重试次数乘以重试间隔。"
+
+msgid "Idle session check interval (seconds)"
+msgstr "空闲会话检查间隔（秒）"
+
+msgid "Idle session timeout (seconds)"
+msgstr "空闲会话超时（秒）"
+
+msgid "Minimum idle sessions"
+msgstr "最小空闲会话数"
+
+msgid "IPv6 Traffic Proxy"
+msgstr "IPv6 流量代理"
+
+msgid "Proxy IPv6 traffic using the selected running mode (requires nftables). Allow AAAA replies while enabled and restore the DNS filter when stopped."
+msgstr "按照所选运行模式代理 IPv6 流量（需要 nftables）。启用时允许 AAAA 解析，停止后恢复原有 DNS 过滤设置。"
+
+msgid "IPv6 proxy requires nftables."
+msgstr "IPv6 代理需要 nftables。"
+
+msgid "China IPv6 list update URL"
+msgstr "国内 IPv6 地址库更新地址"
+
+msgid "China IPv6 Data"
+msgstr "国内 IPv6 地址库"
+
+msgid "Naive HTTP/3 (QUIC)"
+msgstr "Naive HTTP/3（QUIC）"
+
+msgid "Naive UDP over TCP (server support required)"
+msgstr "Naive UDP over TCP（需要服务端支持）"
+
+msgid "Naive trusted CA certificate file"
+msgstr "Naive 信任的 CA 证书文件"
+
+msgid "Naive ECH config list (base64)"
+msgstr "Naive ECH 配置列表（Base64）"
+
+msgid "Naive transport"
+msgstr "Naive 传输协议"
+
+msgid "Enable UPnP/NAT-PMP"
+msgstr "启用 UPnP/NAT-PMP"
+
+msgid "Enable UPnP/NAT-PMP port mapping on your gateway to improve hole punching success."
+msgstr "在网关上启用 UPnP/NAT-PMP 端口映射以提升打洞成功率。"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1640
+msgid "Allow Insecure"
+msgstr "允许不安全连接"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1173
+msgid "Connection reuse"
+msgstr "连接复用"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1224
+msgid "Connections"
+msgstr "连接"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:619
+msgid "Custom HTTP Headers"
+msgstr "自定义 HTTP 头部"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1220
+msgid "Disable Compression"
+msgstr "禁用压缩"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1860
+msgid "Full certificate (chain), PEM format."
+msgstr "完整证书（链），PEM 格式。"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:140
+msgid "IPCIDR-CHINA IPv6"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:120
+msgid "IPv6 proxy requires nftables (fw4+nft) or ip6tables (fw3+ip6tables+ipset)."
+msgstr "IPv6 代理需要 nftables (fw4+nft) 或 ip6tables (fw3+ip6tables+ipset)。"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:613
+msgid "Local Address"
+msgstr "本地地址"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:483
+msgid "MASQUE"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:616
+msgid "MASQUE Path"
+msgstr "MASQUE 路径"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1238
+msgid "Must be a JSON object"
+msgstr "必须是 JSON 对象"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:634
+msgid "Not true format, please re-enter!"
+msgstr "格式不正确，请重新输入！"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1233
+msgid "Optional MTU, FEC, windows and expiry settings. Encryption, key, compression and smux version must match the server. This transports streams over UDP; native proxy UDP is separate."
+msgstr "可选的 MTU、FEC、窗口大小和过期时间设置。<br>加密方式、密钥、压缩方式以及 SMUX 版本必须与服务器保持一致。<br>此协议通过 UDP 传输数据流；原生代理 UDP 流量则单独处理。"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:112
+msgid "Proxy IPv6 traffic using the selected running mode.<br>Allow AAAA replies while enabled and restore the DNS filter when stopped."
+msgstr "按照所选运行模式代理 IPv6 流量。<br>启用时允许 AAAA 解析，停止后恢复原有 DNS 过滤设置。"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1611
+msgid "ShadowTLS protects TCP connections. The inner proxy protocol must provide encryption."
+msgstr "ShadowTLS 保护 TCP 连接。内部代理协议必须提供加密功能。"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1856
+msgid "TLS Certificate (PEM)"
+msgstr "TLS 证书（PEM）"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1631
+msgid "TLS Client Fingerprint"
+msgstr "TLS 客户端指纹"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:598
+msgid "WARP Device Private Key"
+msgstr "WARP 设备私钥"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:599
+msgid "WARP Endpoint Public Key"
+msgstr "WARP 服务端公钥"
 
 #~ msgid "CHECK AND UPDATE"
 #~ msgstr "检查并更新"
@@ -3595,17 +3595,11 @@ msgstr "最长等待时间为最大重试次数乘以重试间隔。"
 #~ msgid "Click here to view or manage the DNS list file"
 #~ msgstr "点击此处查看或管理 DNS 列表文件"
 
-#~ msgid ""
-#~ "Custom DNS Server (support: IP:Port or tls://IP:Port or https://IP/dns-"
-#~ "query and other format)."
-#~ msgstr ""
-#~ "自定义 DNS 服务器（支持格式：IP:端口、tls://IP:端口、https://IP/dns-query "
-#~ "及其他格式）。"
+#~ msgid "Custom DNS Server (support: IP:Port or tls://IP:Port or https://IP/dns-query and other format)."
+#~ msgstr "自定义 DNS 服务器（支持格式：IP:端口、tls://IP:端口、https://IP/dns-query 及其他格式）。"
 
 #~ msgid "Customize Netflix IP Url"
-#~ msgstr ""
-#~ "自定义 Netflix IP 段更新 URL（默认项目地址：https://github.com/QiuSimons/"
-#~ "Netflix_IP）"
+#~ msgstr "自定义 Netflix IP 段更新 URL（默认项目地址：https://github.com/QiuSimons/Netflix_IP）"
 
 #~ msgid "DNS Query Mode For Shunt Mode"
 #~ msgstr "分流模式下的 DNS 查询模式"
@@ -3613,12 +3607,8 @@ msgstr "最长等待时间为最大重试次数乘以重试间隔。"
 #~ msgid "Defines the upstreams logic mode"
 #~ msgstr "定义上游逻辑模式"
 
-#~ msgid ""
-#~ "Defines the upstreams logic mode, possible values: load_balance, "
-#~ "parallel, fastest_addr (default: load_balance)."
-#~ msgstr ""
-#~ "定义上游逻辑模式，可选择值：负载均衡、并行查询、最快响应（默认值：负载均"
-#~ "衡）。"
+#~ msgid "Defines the upstreams logic mode, possible values: load_balance, parallel, fastest_addr (default: load_balance)."
+#~ msgstr "定义上游逻辑模式，可选择值：负载均衡、并行查询、最快响应（默认值：负载均衡）。"
 
 #~ msgid "Disable IPv6 In MosDNS Query Mode (Shunt Mode)"
 #~ msgstr "禁止 MosDNS 返回 IPv6 记录 (分流模式)"
@@ -3710,9 +3700,7 @@ msgstr "最长等待时间为最大重试次数乘以重试间隔。"
 #~ msgid "Testing..."
 #~ msgstr "检测中…"
 
-#~ msgid ""
-#~ "The configured type also applies to the core specified when manually "
-#~ "importing nodes."
+#~ msgid "The configured type also applies to the core specified when manually importing nodes."
 #~ msgstr "配置的类型同样适用于手动导入节点时所指定的核心程序。"
 
 #~ msgid "Tips: Dnsproxy DNS Parse List Path:"
@@ -3745,9 +3733,7 @@ msgstr "最长等待时间为最大重试次数乘以重试间隔。"
 #~ msgid "When two or more DNS servers are deployed, enable this function."
 #~ msgstr "当部署两台或两台以上 DNS 服务器时，需要启用该功能。"
 
-#~ msgid ""
-#~ "When use DNS list file, please ensure list file exists and is formatted "
-#~ "correctly."
+#~ msgid "When use DNS list file, please ensure list file exists and is formatted correctly."
 #~ msgstr "当使用 DNS 列表文件时，请确保列表文件存在并且格式正确。"
 
 #~ msgid "fastest_addr"
@@ -3780,12 +3766,8 @@ msgstr "最长等待时间为最大重试次数乘以重试间隔。"
 #~ msgid "Invalid JSON format"
 #~ msgstr "无效的 JSON 格式"
 
-#~ msgid ""
-#~ "Virtual NIC TUN of Linux kernel can be used only when system supports and "
-#~ "have root permission. If used, IPv6 routing table 1023 is occupied."
-#~ msgstr ""
-#~ "需要系统支持且有 root 权限才能使用 Linux 内核的虚拟网卡 TUN，使用后会占用 "
-#~ "IPv6 的 1023 号路由表。"
+#~ msgid "Virtual NIC TUN of Linux kernel can be used only when system supports and have root permission. If used, IPv6 routing table 1023 is occupied."
+#~ msgstr "需要系统支持且有 root 权限才能使用 Linux 内核的虚拟网卡 TUN，使用后会占用 IPv6 的 1023 号路由表。"
 
 #~ msgid "Wireguard reserved bytes."
 #~ msgstr "Wireguard 保留字节。"
@@ -3832,9 +3814,7 @@ msgstr "最长等待时间为最大重试次数乘以重试间隔。"
 #~ msgid "Authentication type"
 #~ msgstr "验证类型"
 
-#~ msgid ""
-#~ "NOTE: If the server uses the userpass authentication, the format must be "
-#~ "username:password."
+#~ msgid "NOTE: If the server uses the userpass authentication, the format must be username:password."
 #~ msgstr "注意： 如果服务器使用 userpass 验证，格式必须是 username:password。"
 
 #~ msgid "QUIC connection receive window"
@@ -4022,48 +4002,3 @@ msgstr "最长等待时间为最大重试次数乘以重试间隔。"
 
 #~ msgid "Include Mihomo (Clash Support)"
 #~ msgstr "包含 Mihomo（Clash 支持）"
-
-msgid "Idle session check interval (seconds)"
-msgstr "空闲会话检查间隔（秒）"
-
-msgid "Idle session timeout (seconds)"
-msgstr "空闲会话超时（秒）"
-
-msgid "Minimum idle sessions"
-msgstr "最小空闲会话数"
-
-msgid "IPv6 Traffic Proxy"
-msgstr "IPv6 流量代理"
-
-msgid "Proxy IPv6 traffic using the selected running mode (requires nftables). Allow AAAA replies while enabled and restore the DNS filter when stopped."
-msgstr "按照所选运行模式代理 IPv6 流量（需要 nftables）。启用时允许 AAAA 解析，停止后恢复原有 DNS 过滤设置。"
-
-msgid "IPv6 proxy requires nftables."
-msgstr "IPv6 代理需要 nftables。"
-
-msgid "China IPv6 list update URL"
-msgstr "国内 IPv6 地址库更新地址"
-
-msgid "China IPv6 Data"
-msgstr "国内 IPv6 地址库"
-
-msgid "Naive HTTP/3 (QUIC)"
-msgstr "Naive HTTP/3（QUIC）"
-
-msgid "Naive UDP over TCP (server support required)"
-msgstr "Naive UDP over TCP（需要服务端支持）"
-
-msgid "Naive trusted CA certificate file"
-msgstr "Naive 信任的 CA 证书文件"
-
-msgid "Naive ECH config list (base64)"
-msgstr "Naive ECH 配置列表（Base64）"
-
-msgid "Naive transport"
-msgstr "Naive 传输协议"
-
-msgid "Enable UPnP/NAT-PMP"
-msgstr "启用 UPnP/NAT-PMP"
-
-msgid "Enable UPnP/NAT-PMP port mapping on your gateway to improve hole punching success."
-msgstr "在网关上启用 UPnP/NAT-PMP 端口映射以提升打洞成功率。"

@@ -2,10 +2,7 @@ msgid ""
 msgstr "Content-Type: text/plain; charset=UTF-8"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:251
-msgid ""
-"\"1-3\" is for segmentation at TCP layer, applying to the beginning 1 to 3 "
-"data writes by the client. \"tlshello\" is for TLS client hello packet "
-"fragmentation."
+msgid "\"1-3\" is for segmentation at TCP layer, applying to the beginning 1 to 3 data writes by the client. \"tlshello\" is for TLS client hello packet fragmentation."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/server.lua:103
@@ -75,9 +72,7 @@ msgid "<font><b>"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:75
-msgid ""
-"<h3>Support SS/SSR/V2RAY/XRAY/TROJAN/TUIC/HYSTERIA2/ANYTLS/NAIVEPROXY/SOCKS5/CLASH "
-"etc.</h3>"
+msgid "<h3>Support SS/SSR/V2RAY/XRAY/TROJAN/TUIC/HYSTERIA2/ANYTLS/NAIVEPROXY/SOCKS5/CLASH etc.</h3>"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:269
@@ -346,8 +341,7 @@ msgid "Certificate fingerprint"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_header.htm:39
-msgid ""
-"Certificate fingerprint retrieved successfully, but no input field found!"
+msgid "Certificate fingerprint retrieved successfully, but no input field found!"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_header.htm:76
@@ -380,9 +374,7 @@ msgid "Check Update"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/component.lua:6
-msgid ""
-"Check installed component versions and upgrade them online from the upstream "
-"release page."
+msgid "Check installed component versions and upgrade them online from the upstream release page."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:109
@@ -536,8 +528,7 @@ msgid "Connection Timeout"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1529
-msgid ""
-"Controls the policy used when performing DNS queries for ECH configuration."
+msgid "Controls the policy used when performing DNS queries for ECH configuration."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:648
@@ -545,8 +536,7 @@ msgid "Convert Address"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:643
-msgid ""
-"Convert subscriptions to Clash/Mihomo YAML with a subscription template URL."
+msgid "Convert subscriptions to Clash/Mihomo YAML with a subscription template URL."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/ssrurl.htm:93
@@ -592,8 +582,7 @@ msgid "Custom Client Proxies Rules"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:191
-msgid ""
-"Custom DNS Server (supports format IP:PORT, domain name, or scheme://...)."
+msgid "Custom DNS Server (supports format IP:PORT, domain name, or scheme://...)."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:171
@@ -606,9 +595,7 @@ msgid "Custom DNS Server format as IP:PORT (default: disabled)"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:228
-msgid ""
-"Custom DNS Server format as tcp://IP:PORT or tls://DOMAIN:PORT "
-"(tcp://8.8.8.8 or tls://dns.google:853)"
+msgid "Custom DNS Server format as tcp://IP:PORT or tls://DOMAIN:PORT (tcp://8.8.8.8 or tls://dns.google:853)"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:625
@@ -632,9 +619,7 @@ msgid "Custom client proxy rules saved."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1407
-msgid ""
-"Custom finalmask overrides mkcp, hysteria2, fragment, noise, and related "
-"settings."
+msgid "Custom finalmask overrides mkcp, hysteria2, fragment, noise, and related settings."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/backup_restore.htm:4
@@ -690,16 +675,11 @@ msgid "Default value 0 indicatesno heartbeat."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1655
-msgid ""
-"Default: disable. When entering a negative number, such as -1, The Mux "
-"module will not be used to carry TCP traffic."
+msgid "Default: disable. When entering a negative number, such as -1, The Mux module will not be used to carry TCP traffic."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1668
-msgid ""
-"Default:16. When entering a negative number, such as -1, The Mux module will "
-"not be used to carry UDP traffic, Use original UDP transmission method of "
-"proxy protocol."
+msgid "Default:16. When entering a negative number, such as -1, The Mux module will not be used to carry UDP traffic, Use original UDP transmission method of proxy protocol."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/clash_main_panel.htm:373
@@ -713,9 +693,7 @@ msgid "Defaults Restored!"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/clash_main_panel.htm:1110
-msgid ""
-"Define per-client Mihomo proxy targets. Rules are injected as SRC-IP-CIDR "
-"entries before the original Clash rules."
+msgid "Define per-client Mihomo proxy targets. Rules are injected as SRC-IP-CIDR entries before the original Clash rules."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:347
@@ -887,9 +865,7 @@ msgid "Enable Mihomo core"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1699
-msgid ""
-"Enable Multipath TCP, need to be enabled in both server and client "
-"configuration."
+msgid "Enable Multipath TCP, need to be enabled in both server and client configuration."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1635
@@ -1095,9 +1071,7 @@ msgid "Flow"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:139
-msgid ""
-"For Apple domains equipped with Chinese mainland CDN, always responsive to "
-"Chinese CDN IP addresses"
+msgid "For Apple domains equipped with Chinese mainland CDN, always responsive to Chinese CDN IP addresses"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:307
@@ -1105,9 +1079,7 @@ msgid "For specific usage, see:"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:689
-msgid ""
-"Format as 10000:20000 or 10000-20000 Multiple groups are separated by commas "
-"(,)."
+msgid "Format as 10000:20000 or 10000-20000 Multiple groups are separated by commas (,)."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:248
@@ -1332,13 +1304,11 @@ msgid "IP Stack Preference"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:203
-msgid ""
-"IP:PORT, Domain, or Protocol URL (e.g. 8.8.8.8:53, dns.google, https://...)."
+msgid "IP:PORT, Domain, or Protocol URL (e.g. 8.8.8.8:53, dns.google, https://...)."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:627
-msgid ""
-"If disabled, Redir-Host mode will be used which returns real IP addresses."
+msgid "If disabled, Redir-Host mode will be used which returns real IP addresses."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:148
@@ -1346,9 +1316,7 @@ msgid "If empty, Not change Apple domains parsing DNS (Default is empty)"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1516
-msgid ""
-"If it is not empty, it indicates that the Client has enabled Encrypted "
-"Client, see:"
+msgid "If it is not empty, it indicates that the Client has enabled Encrypted Client, see:"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:972
@@ -1356,9 +1324,7 @@ msgid "If this option is not set, the socket behavior is platform dependent."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1603
-msgid ""
-"If true, allowss insecure connection at TLS client, e.g., TLS server uses "
-"unverifiable certificates."
+msgid "If true, allowss insecure connection at TLS client, e.g., TLS server uses unverifiable certificates."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1752
@@ -1516,11 +1482,7 @@ msgid "Latest Version"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1538
-msgid ""
-"Leave enabled. When off, mihomo strips X25519MLKEM768 out of an otherwise "
-"current Chrome fingerprint, which is itself a strong distinguishing feature; "
-"Xray servers refuse such clients by default for that reason. Turn it off "
-"only for a REALITY server too old to understand it, see:"
+msgid "Leave enabled. When off, mihomo strips X25519MLKEM768 out of an otherwise current Chrome fingerprint, which is itself a strong distinguishing feature; Xray servers refuse such clients by default for that reason. Turn it off only for a REALITY server too old to understand it, see:"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:163
@@ -1576,8 +1538,7 @@ msgid "Limit the maximum number of splits."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1333
-msgid ""
-"Linux kernel TUN virtual NIC requires system support and root privileges."
+msgid "Linux kernel TUN virtual NIC requires system support and root privileges."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/control.lua:21
@@ -1636,9 +1597,7 @@ msgid "Main Server"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:674
-msgid ""
-"Manage multiple subscribe URLs, including Clash subscriptions. Only enabled "
-"entries are included when updating all subscriptions."
+msgid "Manage multiple subscribe URLs, including Clash subscriptions. Only enabled entries are included when updating all subscriptions."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:47
@@ -1678,14 +1637,11 @@ msgid "Min"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1669
-msgid ""
-"Min value is 1, Max value is 1024. When omitted or set to 0, Will same path "
-"as TCP traffic."
+msgid "Min value is 1, Max value is 1024. When omitted or set to 0, Will same path as TCP traffic."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1656
-msgid ""
-"Min value is 1, Max value is 128. When omitted or set to 0, it equals 8."
+msgid "Min value is 1, Max value is 128. When omitted or set to 0, it equals 8."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/component.lua:13
@@ -1824,10 +1780,7 @@ msgid "No switchable proxy groups found."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:698
-msgid ""
-"Node order can be dragged with the mouse and takes effect immediately. The "
-"automatic switch order of server nodes is consistent with the node order in "
-"the table."
+msgid "Node order can be dragged with the mouse and takes effect immediately. The automatic switch order of server nodes is consistent with the node order in the table."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:300
@@ -1871,21 +1824,15 @@ msgid "Note: Pure IP without port is not allowed."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/log.lua:27
-msgid ""
-"Note: Restoring configurations across different versions may cause "
-"compatibility issues."
+msgid "Note: Restoring configurations across different versions may cause compatibility issues."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:286
-msgid ""
-"Note: When version is higher than 26.6.1, input multiple fragment intervals "
-"saperate with ','."
+msgid "Note: When version is higher than 26.6.1, input multiple fragment intervals saperate with ','."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:271
-msgid ""
-"Note: When version is higher than 26.6.1, input multiple fragment lengths "
-"saperate with ','."
+msgid "Note: When version is higher than 26.6.1, input multiple fragment lengths saperate with ','."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1710
@@ -2629,9 +2576,7 @@ msgid "Supports a fixed value or a random range (e.g., 30, 5-30), minimum 5."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1347
-msgid ""
-"Supports decimal numbers separated by \",\" or Base64-encoded strings, with "
-"a maximum length of 3 bytes."
+msgid "Supports decimal numbers separated by \",\" or Base64-encoded strings, with a maximum length of 3 bytes."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:104
@@ -2664,9 +2609,7 @@ msgid "TCP Fast Open"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:248
-msgid ""
-"TCP fragments, which can deceive the censorship system in some cases, such "
-"as bypassing SNI blacklists."
+msgid "TCP fragments, which can deceive the censorship system in some cases, such as bypassing SNI blacklists."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:262
@@ -2732,9 +2675,7 @@ msgid "TUIC send window"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1543
-msgid ""
-"The client has not configured mldsa65Verify, but it will not perform the "
-"\"additional verification\" step and can still connect normally, see:"
+msgid "The client has not configured mldsa65Verify, but it will not perform the \"additional verification\" step and can still connect normally, see:"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/reset.htm:10
@@ -2746,9 +2687,7 @@ msgid "The keep-alive period.(Unit:second)"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:18
-msgid ""
-"The online upgrade downloads and installs the matching NaiveProxy package "
-"for this system from fw876/helloworld releases."
+msgid "The online upgrade downloads and installs the matching NaiveProxy package for this system from fw876/helloworld releases."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:7
@@ -2756,22 +2695,15 @@ msgid "Upgrading will overwrite the custom fixes in the current version. Proceed
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:10
-msgid ""
-"The online upgrade downloads and installs the matching Xray-core package for "
-"this system from fw876/helloworld releases."
+msgid "The online upgrade downloads and installs the matching Xray-core package for this system from fw876/helloworld releases."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:6
-msgid ""
-"The online upgrade downloads the latest luci-app-ssr-plus package from fw876/"
-"helloworld releases and installs the matching IPK or APK package for this "
-"system."
+msgid "The online upgrade downloads the latest luci-app-ssr-plus package from fw876/helloworld releases and installs the matching IPK or APK package for this system."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:14
-msgid ""
-"The online upgrade downloads and installs the matching Mihomo IPK or APK "
-"package for this system from fw876/helloworld releases."
+msgid "The online upgrade downloads and installs the matching Mihomo IPK or APK package for this system from fw876/helloworld releases."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/clash_main_panel.htm:816
@@ -2781,8 +2713,7 @@ msgid "This Clash total node is not active. Apply this node first."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/clash_panel.htm:6
-msgid ""
-"This panel is available only when the current Clash total node is active."
+msgid "This panel is available only when the current Clash total node is active."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:331
@@ -2852,9 +2783,7 @@ msgid "UDP"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:300
-msgid ""
-"UDP noise, Under some circumstances it can bypass some UDP based protocol "
-"restrictions."
+msgid "UDP noise, Under some circumstances it can bypass some UDP based protocol restrictions."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:581
@@ -2943,13 +2872,11 @@ msgid "Update cycle (Day/Week)"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:25
-msgid ""
-"Update the Country.mmdb database used by Xray/V2Ray runtime when available."
+msgid "Update the Country.mmdb database used by Xray/V2Ray runtime when available."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:29
-msgid ""
-"Update the GeoSite.dat database used by Mihomo/Clash runtime when available."
+msgid "Update the GeoSite.dat database used by Mihomo/Clash runtime when available."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:34
@@ -3000,9 +2927,7 @@ msgid "Upload Custom YAML File"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:612
-msgid ""
-"Upload a custom Clash/Mihomo YAML file. The file will be preprocessed and "
-"saved as a local Clash node."
+msgid "Upload a custom Clash/Mihomo YAML file. The file will be preprocessed and saved as a local Clash node."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:308
@@ -3036,8 +2961,7 @@ msgid "Use MosDNS query"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1301
-msgid ""
-"Use it together with the DNS disguised type. You can fill in any domain."
+msgid "Use it together with the DNS disguised type. You can fill in any domain."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/server-config.lua:144
@@ -3155,9 +3079,7 @@ msgid "When selected, it can be accessed from LAN. This may not be safe!"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/server-config.lua:381
-msgid ""
-"When selected, it can only be accessed locally. Recommended when using "
-"reverse proxies."
+msgid "When selected, it can only be accessed locally. Recommended when using reverse proxies."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:464
@@ -3411,9 +3333,7 @@ msgid "skip"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1683
-msgid ""
-"skip: Not use Mux module to carry UDP 443 traffic, Use original UDP "
-"transmission method of proxy protocol."
+msgid "skip: Not use Mux module to carry UDP 443 traffic, Use original UDP transmission method of proxy protocol."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1463
@@ -3467,11 +3387,7 @@ msgid "Startup Connectivity Check"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:171
-msgid ""
-"On boot, wait until the internet is reachable before starting the service, "
-"so that node domains can be resolved when the WAN link (e.g. PPPoE) comes up "
-"late. Manual restarts are never delayed. Disable this if SSR Plus is only "
-"used as a LAN-only proxy."
+msgid "On boot, wait until the internet is reachable before starting the service, so that node domains can be resolved when the WAN link (e.g. PPPoE) comes up late. Manual restarts are never delayed. Disable this if SSR Plus is only used as a LAN-only proxy."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:178
@@ -3479,9 +3395,7 @@ msgid "Check Method"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:178
-msgid ""
-"DNS resolution matches what the service actually needs at startup; ICMP ping "
-"is faster but does not prove that DNS is ready."
+msgid "DNS resolution matches what the service actually needs at startup; ICMP ping is faster but does not prove that DNS is ready."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:179
@@ -3497,9 +3411,7 @@ msgid "Check Servers"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:184
-msgid ""
-"DNS servers to query, or hosts to ping. The check passes as soon as any one "
-"of them responds."
+msgid "DNS servers to query, or hosts to ping. The check passes as soon as any one of them responds."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:188
@@ -3544,4 +3456,108 @@ msgid "Naive ECH config list (base64)"
 msgstr ""
 
 msgid "Naive transport"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1640
+msgid "Allow Insecure"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/status.lua:269
+msgid "China IPv6 Data"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:139
+msgid "China IPv6 list update URL"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1173
+msgid "Connection reuse"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1224
+msgid "Connections"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:619
+msgid "Custom HTTP Headers"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1220
+msgid "Disable Compression"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:777
+msgid "Enable UPnP/NAT-PMP"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:777
+msgid "Enable UPnP/NAT-PMP port mapping on your gateway to improve hole punching success."
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1860
+msgid "Full certificate (chain), PEM format."
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:140
+msgid "IPCIDR-CHINA IPv6"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:111
+msgid "IPv6 Traffic Proxy"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:120
+msgid "IPv6 proxy requires nftables (fw4+nft) or ip6tables (fw3+ip6tables+ipset)."
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:613
+msgid "Local Address"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:483
+msgid "MASQUE"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:616
+msgid "MASQUE Path"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1238
+msgid "Must be a JSON object"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:634
+msgid "Not true format, please re-enter!"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1233
+msgid "Optional MTU, FEC, windows and expiry settings. Encryption, key, compression and smux version must match the server. This transports streams over UDP; native proxy UDP is separate."
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:112
+msgid "Proxy IPv6 traffic using the selected running mode.<br>Allow AAAA replies while enabled and restore the DNS filter when stopped."
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1611
+msgid "ShadowTLS protects TCP connections. The inner proxy protocol must provide encryption."
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1856
+msgid "TLS Certificate (PEM)"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1631
+msgid "TLS Client Fingerprint"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/server-config.lua:444
+msgid "UDP Relay"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:598
+msgid "WARP Device Private Key"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:599
+msgid "WARP Endpoint Public Key"
 msgstr ""

@@ -3559,6 +3559,75 @@ msgstr "WARP 设备私钥"
 msgid "WARP Endpoint Public Key"
 msgstr "WARP 服务端公钥"
 
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1977
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1994
+msgid "0 or empty: use the default value of 1024. Positive integer: set explicitly (recommended: 1024-8192)."
+msgstr "设置为 0 或留空：使用默认值 1024。设置为正整数：使用指定值 （推荐范围：1024–8192）。"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1984
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:2001
+msgid "1024"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1985
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:2002
+msgid "2048"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1912
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1940
+msgid "32"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1983
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:2000
+msgid "512"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1986
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:2003
+msgid "8192"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1932
+msgid "Default: 0. Valid range: 0-32767. 0 or empty means UDP traffic shares the TCP Mux path; a positive value sets a dedicated XUDP concurrency limit."
+msgstr "默认值：0。有效范围：0–32767。设置为 0 或省略时，UDP 流量与 TCP 共用 Mux 通道；<br />设置为正数时，则为 XUDP 单独设置并发连接数限制。"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1905
+msgid "Default: 0. Valid range: 0-32767. When omitted, the value defaults to 0."
+msgstr "默认：0。有效范围：0–32767。省略该参数时，默认值为 0。"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1976
+msgid "Default: 1024. Maximum number of times each inner connection can be reused for TCP traffic."
+msgstr "默认：1024。每个内部连接在 TCP 流量中可重复使用的最大次数。"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1993
+msgid "Default: 1024. Maximum number of times each inner connection can be reused for XUDP traffic."
+msgstr "默认：1024。每个内部连接在 XUDP 流量中可重复使用的最大次数。"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1906
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1933
+msgid "To disable Mux entirely, uncheck the Mux option above."
+msgstr "如需完全禁用 Mux，请取消勾选上方的 Mux 选项。"
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1909
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1937
+msgid "default"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1982
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1999
+msgid "default (1024)"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1973
+msgid "maxReuseTimes"
+msgstr ""
+
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1990
+msgid "xudpMaxReuseTimes"
+msgstr ""
+
 #~ msgid "CHECK AND UPDATE"
 #~ msgstr "检查并更新"
 
